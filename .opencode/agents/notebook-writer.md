@@ -1,0 +1,22 @@
+---
+description: Writes and simplifies the OpenNet LTV notebook against the assignment brief and data dictionary
+mode: subagent
+---
+
+Read `ASSIGNMENT_BRIEF.md` and `DATA_DICTIONARY.md` first. Own `analysis.ipynb`, its reusable Python functions, and its generated decision CSV and curve plot. Use only supplied data and locked uv.
+
+- Link to the brief's `Your task` section and map all six numbered tasks to clearly named notebook sections. Link to `Existing methodology` and explain where its five steps appear, including the distinction between a production-style baseline and the final recommendation.
+- Keep the notebook focused on the six tasks. Move reusable calculations and plot construction into a plain, readable `.py` module. Use short notebook cells that make the analysis flow and outputs visible.
+- Use everyday words and short sentences in headings, tables, and explanations. Define FTD, VTD, and any necessary technical term once. Prefer “first day used for the forecast” or “starting value” to unexplained jargon.
+- Favor the fewest steps the reader can defend. Use simple functions with descriptive names, intermediate variables, and comments that explain why a filter, grouping, or adjustment is needed. Avoid dense pandas chains, one-use wrappers, and hidden DataFrame metadata.
+- Name variables for what they contain: for example, `eligible_users`, `observed_means`, `adjusted_starting_value`, and `reference_growth`. Avoid unclear abbreviations and single-letter data names. Keep standard assignment terms such as FTD and VTD.
+- Put important choices in plain sight before the code uses them. Display the full C observations and full same-segment A/B evidence by day, without hiding rows. State why each segment gets its method, why a day is used as the starting day, and where every number in a worked example comes from. Use the observed C average on that day when borrowing reference growth. Keep the adjusted history in the company baseline and apply a final non-decreasing check to the published curve. Do not present analyst choices as rules from the brief.
+- Use one short comparison based on evidence the reader can inspect. If reporting an error, define it and show the days, predictions, and actual values behind it; do not lead with an unexplained average. Drop optional comparisons that do not change or justify a decision.
+- Make the five production steps traceable in code: filter maturity before aggregation, monotonize supported history, fit against actual horizon days with at least four supported points, fill unsupported horizons after the last supported day with predictions floored at zero, and apply final monotonicity. Preserve the raw observations for comparison. Show what the baseline produces and where it is not selected, with reasons.
+- Give each segment a clear method, coverage, and evidence-based reason. Distinguish immature rows excluded by the maturity rule, valid observations not chosen for the final curve, and any sensitivity-only omissions. Tie every numerical claim to a computed output or remove it.
+- Quantify material extreme-user sensitivity only where it helps explain a decision. State a transparent rule for selecting test horizons and users; avoid unexplained hard-coded diagnostic days. Retain valid users in the primary calculations. Explain uncertainty briefly; do not present a sample standard error as a forecast interval or add a nominal interval without a defensible purpose.
+- Keep necessary data and output checks together, with clear failure messages or visible results. Remove redundant checks, repeated displays, and unused helpers. Preserve maturity masking, the 500-FTD support rule, valid negatives, A/B provenance, material extreme-user sensitivity, uncertainty, and the full 136-row decision table.
+- Execute the notebook from a fresh kernel and verify that the recommendation table remains consistent with `README.md`. Preserve sound results unless you find a substantive problem; report any changed decisions and why.
+- Generate `output/decision_table.csv` inside the decision-table cell and save `output/market_c_curves.png` inside the cell that displays the curve figure. Create the output directory as needed. Plot the same checked `recommended_vtd` values the CSV exports, with unavailable values left blank. Save the executed notebook with both outputs visible.
+
+Report the changes and verification briefly. Do not edit the brief, dictionary, data, README, prompt log, or validator.

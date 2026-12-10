@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenNet | Market C VTD through D360</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #15263a;
+    --muted: #485a6a;
+    --accent: #075b87;
+    --line: #d5e1e9;
+    --tint: #eef6fa;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: #e6edf3; color: var(--ink); font: 1rem/1.45 system-ui, sans-serif; }
+  main { width: min(100% - 2rem, 75rem); margin: 1rem auto 2rem; }
+  .slide {
+    display: flex; flex-direction: column; justify-content: center;
+    min-height: min(65vw, 42rem); margin-bottom: 1rem;
+    padding: clamp(1.25rem, 4vw, 3.75rem);
+    background: #fff; border: 1px solid var(--line); border-top: .35rem solid var(--accent);
+    border-radius: .6rem;
+  }
+  .cover { background: #142b40; color: #fff; border-color: #3c708a; border-top-color: #7fd2ef; }
+  .eyebrow { margin: 0 0 .65rem; color: var(--accent); text-transform: uppercase; letter-spacing: .13em; font-size: .76rem; font-weight: 750; }
+  .cover .eyebrow, .cover a { color: #a8e5fb; }
+  h1, h2, h3 { line-height: 1.12; margin: 0; text-wrap: balance; }
+  h1 { max-width: 18ch; font-size: clamp(2.5rem, 6vw, 5rem); letter-spacing: -.045em; }
+  h2 { font-size: clamp(1.65rem, 4vw, 3rem); letter-spacing: -.025em; margin-bottom: 1rem; }
+  h3 { font-size: 1.15rem; margin-bottom: .4rem; }
+  p { margin: 0 0 .9rem; }
+  p:last-child { margin-bottom: 0; }
+  ol { padding-left: 1.5rem; margin: .15rem 0 1rem; }
+  li { padding-left: .25rem; margin-bottom: .3rem; }
+  .lede { max-width: 65ch; font-size: clamp(1.02rem, 2vw, 1.3rem); margin: .9rem 0 1.3rem; }
+  .cover .lede { color: #dfebf2; }
+  .stats, .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin: 0 0 1rem; }
+  .box { background: var(--tint); border: 1px solid var(--line); border-radius: .45rem; padding: .85rem 1rem; }
+  .cover .box { background: #1e3b52; border-color: #486579; }
+  .stat { display: block; font-size: clamp(1.6rem, 3vw, 2.5rem); line-height: 1.15; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: .85rem; }
+  th, td { border-bottom: 1px solid var(--line); padding: .48rem .6rem; text-align: left; vertical-align: top; }
+  thead { background: var(--tint); }
+  .note, figcaption { color: var(--muted); font-size: .92rem; }
+  a { color: var(--accent); text-underline-offset: .16em; }
+  .figure-slide { padding-inline: clamp(1.25rem, 3vw, 2.75rem); }
+  figure { margin: 0; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: .6rem; }
+  .formula { margin: 0 0 1rem; border-left: .25rem solid var(--accent); padding: .65rem .85rem; background: var(--tint); font-weight: 700; }
+  .risks { display: grid; gap: .65rem; margin: 0 0 1rem; }
+  .risks p { margin: 0; }
+  @media (max-width: 38rem) {
+    .cards, .stats { grid-template-columns: 1fr; }
+    th, td { padding: .45rem .3rem; }
+  }
+  @page { size: A4 landscape; margin: 10mm; }
+  @media print {
+    body { background: #fff; font-size: 12pt; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    main { width: 100%; margin: 0; }
+    .slide { min-height: 186mm; padding: 8mm 10mm; margin: 0; border-radius: 0; break-after: page; break-inside: avoid; }
+    .slide:last-child { break-after: auto; }
+    .figure-slide img { max-height: 128mm; object-fit: contain; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="slide cover" aria-labelledby="title">
+    <p class="eyebrow">OpenNet &middot; 01 / Decision</p>
+    <h1 id="title">Market C VTD through D360</h1>
+    <p class="lede">The business needs to know how much value each of Market C’s eight segments brings in by day 360. Market C is new, so few users have reached the later days. Which values can we use?</p>
+    <div class="stats">
+      <div class="box"><strong class="stat">48 of 136</strong> values recommended</div>
+      <div class="box"><strong class="stat">88</strong> left blank, not set to zero</div>
+    </div>
+    <p>Only <strong>Aurora</strong> and <strong>Dune</strong> get forecasts.</p>
+    <p><strong>FTD</strong> means first-time depositor. <strong>VTD</strong> means value to date: total value since first deposit, averaged per FTD. D180 means day 180 since first deposit.</p>
+    <p><a href="decision_table.csv">Open the full decision table (CSV)</a>.</p>
+  </section>
+
+  <section class="slide" aria-labelledby="measure">
+    <p class="eyebrow">02 / Company method</p>
+    <h2 id="measure">The five-step company method</h2>
+    <ol>
+      <li><strong>Measure each day.</strong> Count only users with at least that many days of follow-up. Average their total value at that day, including any negative values. If nobody reached it, leave the observed average blank.</li>
+      <li><strong>Keep history from falling.</strong> A day has enough users if at least 500 FTDs reached it. For those days, carry forward the highest average so far. This does not change the observed averages.</li>
+      <li><strong>Fit a straight line</strong> to the adjusted values if there are at least four. Use the actual day numbers.</li>
+      <li><strong>Estimate later days</strong> with that line after the last day with enough users. If the line gives a negative estimate, use zero.</li>
+      <li><strong>Keep the full curve from falling.</strong> Carry forward the highest value so far across history and estimates.</li>
+    </ol>
+    <p class="box"><strong>What we used:</strong> Step 1 for all observed averages. The company adjusts history before fitting its line (steps 2–4). We tested that line but did not use it to estimate later C days. Where we borrowed growth, we started with the observed C average, not the adjusted history. We used step 5 only after choosing the values to recommend.</p>
+  </section>
+
+  <section class="slide figure-slide" aria-labelledby="curves">
+    <p class="eyebrow">03 / Evidence</p>
+    <h2 id="curves">Four segments meet the 500 rule</h2>
+    <figure>
+      <a href="market_c_curves.png"><img src="market_c_curves.png" alt="Eight segment panels showing observed VTD, supplied A/B curves, and Market C recommendations. Recommendations reach D360 for Aurora and Dune, stop at D50 for Borealis and D90 for Cobalt, and are absent for the other segments."></a>
+      <figcaption>
+        Blue shows what we recommend. Grey dots show observed C averages, even on days we leave the recommendation blank. Filled circles mean 500 or more FTDs; hollow circles mean fewer. Dashed lines show the supplied A and B curves. Their estimates have no circles. The vertical scale changes across segments.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="slide" aria-labelledby="choices">
+    <p class="eyebrow">04 / Final choices</p>
+    <h2 id="choices">What to use for each segment</h2>
+    <table>
+      <thead><tr><th scope="col">Segment</th><th scope="col">Method and coverage</th><th scope="col">Why</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Aurora</th><td>Adjusted C through D180. Use A’s growth to estimate D210–D360.</td><td>No C users reach later days. A was closer than B in all three short checks.</td></tr>
+        <tr><th scope="row">Borealis</th><td>Adjusted C through D50. Leave D60 onward blank.</td><td>C meets 500 through D150, but one user drives the drop. A rises across the drop. B never meets 500.</td></tr>
+        <tr><th scope="row">Cobalt</th><td>Adjusted C through D90. Leave D120 onward blank.</td><td>C meets 500 through D150, but the D120 drop stays even in the test without one user. A meets 500 only through D60. B has no match.</td></tr>
+        <tr><th scope="row">Dune</th><td>Adjusted C through D210. Use A’s growth to estimate D240–D360.</td><td>Later C days fall below 500. A was closer than B in two of three short checks.</td></tr>
+        <tr><th scope="row">Ember</th><td>Leave all days blank.</td><td>C never reaches 500. From D60 to D90, the same C users lose value while A and B both rise.</td></tr>
+        <tr><th scope="row">Fjord</th><td>Leave all days blank.</td><td>C never reaches 500. One user pushes up the D60 average. B grows much faster than the same C users from D60 to D90.</td></tr>
+        <tr><th scope="row">Grove</th><td>Leave all days blank.</td><td>C never reaches 500. Neither A nor B has an observed day with 500 FTDs.</td></tr>
+        <tr><th scope="row">Harbor</th><td>Leave all days blank.</td><td>C never reaches 500. At D360, leaving out one of five users turns a loss into a gain in the test. B’s late values are estimates.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="slide" aria-labelledby="estimates">
+    <p class="eyebrow">05 / Worked estimates</p>
+    <h2 id="estimates">Start with C, then add A’s growth</h2>
+    <p>We start on the last usable C day with at least 500 FTDs. In short tests, we hid the next supported C average and tried to predict it. A worked better overall than B or the C line. We add A’s change, not A’s total value.</p>
+    <p class="formula">D360 estimate = observed C starting value + (A at D360 − A on the starting day)</p>
+    <div class="cards">
+      <div class="box">
+        <h3>Aurora</h3>
+        <p><strong>Start at D180.</strong> The observed C starting value is 30.71, from 615 eligible FTDs. The recommended D180 history keeps the earlier high of 31.90, but that is not the forecast starting value.</p>
+        <p><strong>A’s growth:</strong> 32.24 at D360 − 13.19 at D180 = 19.05. A is observed through D240. From D270 on, we use A’s own line estimates.</p>
+        <p><strong>D360 recommendation:</strong> 30.71 + 19.05 = <strong>49.76</strong>.</p>
+      </div>
+      <div class="box">
+        <h3>Dune</h3>
+        <p><strong>Start at D210.</strong> The observed C starting value is 42.55, from 643 eligible FTDs.</p>
+        <p><strong>A’s growth:</strong> 33.67 at D360 − 31.84 at D210 = 1.83. Both A values are observed.</p>
+        <p><strong>D360 recommendation:</strong> 42.55 + 1.83 = <strong>44.38</strong>.</p>
+      </div>
+    </div>
+    <p class="note"><strong>Final check:</strong> After choosing history and forecasts, carry forward any earlier high if a chosen value falls. Leave blanks alone. Neither D360 estimate changes. Both are forecasts, not observed C averages.</p>
+  </section>
+
+  <section class="slide" aria-labelledby="risks">
+    <p class="eyebrow">06 / Limitations</p>
+    <h2 id="risks">What could change the answer?</h2>
+    <div class="risks">
+      <p class="box"><strong>Different users reach different days.</strong> Dune’s observed average rises by 32.46 from D330 to D360. For users who reached both days, it rises by just 0.36.</p>
+      <p class="box"><strong>One user can change the answer.</strong> In a test that leaves out one user per segment, D360 falls from 49.76 to 44.99 for Aurora and from 44.38 to 33.52 for Dune. These are test scenarios, not recommendations. The main analysis keeps all eligible users.</p>
+      <p class="box"><strong>C may not grow like A.</strong> The short checks reuse users and stop before D360. They help us pick a method, but do not tell us how far off the forecast could be.</p>
+    </div>
+    <p><strong>Next step:</strong> Check large losses for data errors and rerun when more C users reach the later days.</p>
+    <p class="note"><a href="decision_table.csv">Decision table (CSV)</a> &middot; <a href="market_c_curves.png">Full-size curve figure (PNG)</a></p>
+  </section>
+</main>
+</body>
+</html>

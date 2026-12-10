@@ -1,0 +1,137 @@
+segment,day,ftd_count,observed_vtd,supported,recommended_vtd,sensitivity_without_one,method,reason
+segment_aurora,7,6188,2.5507328258025046,True,2.5507328258025046,2.482946273821917,C history,500+ C FTDs.
+segment_aurora,14,6068,2.074437416086931,True,2.5507328258025046,2.482946273821917,C history,500+ C FTDs. Kept the earlier high.
+segment_aurora,20,5769,3.89390915078719,True,3.89390915078719,3.7856572033857487,C history,500+ C FTDs.
+segment_aurora,30,5059,7.149794833322138,True,7.149794833322138,6.985046298663089,C history,500+ C FTDs.
+segment_aurora,40,4374,7.806522288270622,True,7.806522288270622,7.609171719044546,C history,500+ C FTDs.
+segment_aurora,50,3991,12.797406958247983,True,12.797406958247983,12.550447971195037,C history,500+ C FTDs.
+segment_aurora,60,3623,15.504117160201131,True,15.504117160201131,15.16703731951248,C history,500+ C FTDs.
+segment_aurora,90,2834,24.74507687451641,True,24.74507687451641,23.986247261033427,C history,500+ C FTDs.
+segment_aurora,120,2016,31.904150074854265,True,31.904150074854265,30.642307251905013,C history,500+ C FTDs.
+segment_aurora,150,1444,27.442671549689194,True,31.904150074854265,30.642307251905013,C history,500+ C FTDs. Kept the earlier high.
+segment_aurora,180,615,30.710767659058863,True,31.904150074854265,30.642307251905013,C history,500+ C FTDs. Kept the earlier high.
+segment_aurora,210,0,,False,36.17076765905886,31.397025572149182,C + A observed growth,No C user reached this day. A is closer than B in the short test. Add A growth from D180 (observed at D210).
+segment_aurora,240,0,,False,42.98076765905886,38.207025572149185,C + A observed growth,No C user reached this day. A is closer than B in the short test. Add A growth from D180 (observed at D240).
+segment_aurora,270,0,,False,42.98076765905886,38.207025572149185,C + A extrapolated growth,No C user reached this day. A is closer than B in the short test. Add A growth from D180 (extrapolated at D270).
+segment_aurora,300,0,,False,44.570767659058866,39.79702557214919,C + A extrapolated growth,No C user reached this day. A is closer than B in the short test. Add A growth from D180 (extrapolated at D300).
+segment_aurora,330,0,,False,47.17076765905887,42.39702557214919,C + A extrapolated growth,No C user reached this day. A is closer than B in the short test. Add A growth from D180 (extrapolated at D330).
+segment_aurora,360,0,,False,49.76076765905887,44.98702557214919,C + A extrapolated growth,No C user reached this day. A is closer than B in the short test. Add A growth from D180 (extrapolated at D360).
+segment_borealis,7,5292,2.012867902868367,True,2.012867902868367,2.011935481184464,C history,500+ C FTDs.
+segment_borealis,14,5021,3.435668025043577,True,3.435668025043577,3.435015906866434,C history,500+ C FTDs.
+segment_borealis,20,4754,2.3839667319531133,True,3.435668025043577,3.435015906866434,C history,500+ C FTDs. Kept the earlier high.
+segment_borealis,30,4199,4.466227472049083,True,4.466227472049083,4.4613399040872315,C history,500+ C FTDs.
+segment_borealis,40,3691,4.399405065984232,True,4.466227472049083,4.4613399040872315,C history,500+ C FTDs. Kept the earlier high.
+segment_borealis,50,3387,4.296577333325479,True,4.466227472049083,4.4613399040872315,C history,500+ C FTDs. Kept the earlier high.
+segment_borealis,60,3025,-3.122671332180793,True,,,Unavailable,500+ C FTDs; C point not chosen. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,90,2507,-2.9983167954386123,True,,,Unavailable,500+ C FTDs; C point not chosen. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,120,1950,-3.7183698716170768,True,,,Unavailable,500+ C FTDs; C point not chosen. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,150,1080,-3.7294400950584268,True,,,Unavailable,500+ C FTDs; C point not chosen. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,180,496,-26.407773171000006,False,,,Unavailable,C below 500 FTDs. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,210,373,-33.06069447623887,False,,,Unavailable,C below 500 FTDs. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,240,69,210.25554319910435,False,,,Unavailable,C below 500 FTDs. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,270,0,,False,,,Unavailable,No C user reached this day. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,300,0,,False,,,Unavailable,No C user reached this day. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,330,0,,False,,,Unavailable,No C user reached this day. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_borealis,360,0,,False,,,Unavailable,No C user reached this day. A concentrated loss makes C unstable; A and B do not justify a replacement.
+segment_cobalt,7,1679,5.127370934596486,True,5.127370934596486,4.62636691062938,C history,500+ C FTDs.
+segment_cobalt,14,1608,8.129397838576368,True,8.129397838576368,7.269663635726322,C history,500+ C FTDs.
+segment_cobalt,20,1544,9.600287344699028,True,9.600287344699028,8.705846661307,C history,500+ C FTDs.
+segment_cobalt,30,1434,11.300245388048744,True,11.300245388048744,9.73687865075764,C history,500+ C FTDs.
+segment_cobalt,40,1352,12.416512177076331,True,12.416512177076331,11.977564586883863,C history,500+ C FTDs.
+segment_cobalt,50,1288,13.68464079508882,True,13.68464079508882,11.977564586883863,C history,500+ C FTDs.
+segment_cobalt,60,1225,14.082310298244002,True,14.082310298244002,12.437044060630965,C history,500+ C FTDs.
+segment_cobalt,90,1027,11.813078573225901,True,14.082310298244002,15.1690888372692,C history,500+ C FTDs. Kept the earlier high.
+segment_cobalt,120,874,-5.983519043945994,True,,,Unavailable,500+ C FTDs; C point not chosen. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,150,643,-37.84843740851275,True,,,Unavailable,500+ C FTDs; C point not chosen. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,180,373,1.8591546441882034,False,,,Unavailable,C below 500 FTDs. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,210,167,16.02143499396946,False,,,Unavailable,C below 500 FTDs. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,240,58,-2.305045832991379,False,,,Unavailable,C below 500 FTDs. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,270,0,,False,,,Unavailable,No C user reached this day. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,300,0,,False,,,Unavailable,No C user reached this day. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,330,0,,False,,,Unavailable,No C user reached this day. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_cobalt,360,0,,False,,,Unavailable,No C user reached this day. The loss remains in the one-user test; A lacks late support and B is absent.
+segment_dune,7,912,14.113440936996163,True,14.113440936996163,10.84362406826685,C history,500+ C FTDs.
+segment_dune,14,904,16.127161652784626,True,16.127161652784626,12.83060634082824,C history,500+ C FTDs.
+segment_dune,20,902,21.3725403906153,True,21.3725403906153,18.07448926080533,C history,500+ C FTDs.
+segment_dune,30,891,21.016228771252525,True,21.3725403906153,18.07448926080533,C history,500+ C FTDs. Kept the earlier high.
+segment_dune,40,889,23.14040750762441,True,23.14040750762441,19.7960649391089,C history,500+ C FTDs.
+segment_dune,50,884,24.301702163008034,True,24.301702163008034,20.939737376839975,C history,500+ C FTDs.
+segment_dune,60,876,25.663074685379566,True,25.663074685379566,22.271927789763545,C history,500+ C FTDs.
+segment_dune,90,863,28.03424150472086,True,28.03424150472086,24.594702796084338,C history,500+ C FTDs.
+segment_dune,120,834,31.400453426960073,True,31.400453426960073,27.845211944460143,C history,500+ C FTDs.
+segment_dune,150,766,32.88291074660966,True,32.88291074660966,29.01358565170405,C history,500+ C FTDs.
+segment_dune,180,700,34.75997566448457,True,34.75997566448457,30.15955529884163,C history,500+ C FTDs.
+segment_dune,210,643,42.547077463678534,True,42.547077463678534,31.693356404314958,C history,500+ C FTDs.
+segment_dune,240,477,36.20308702532788,False,44.16707746367854,33.31335640431496,C + A observed growth,C below 500 FTDs. A is closer than B on most test days. Add A growth from D210 (observed at D240).
+segment_dune,270,217,34.19881014329171,False,44.16707746367854,33.31335640431496,C + A observed growth,C below 500 FTDs. A is closer than B on most test days. Add A growth from D210 (observed at D270).
+segment_dune,300,213,34.3214547677169,False,44.16707746367854,33.31335640431496,C + A observed growth,C below 500 FTDs. A is closer than B on most test days. Add A growth from D210 (observed at D300).
+segment_dune,330,183,39.46260843434481,False,44.16707746367854,33.31335640431496,C + A observed growth,C below 500 FTDs. A is closer than B on most test days. Add A growth from D210 (observed at D330).
+segment_dune,360,116,71.9257119417112,False,44.37707746367853,33.52335640431496,C + A observed growth,C below 500 FTDs. A is closer than B on most test days. Add A growth from D210 (observed at D360).
+segment_ember,7,393,3.4316580315323155,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,14,393,2.941526253364886,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,20,391,2.666518455496675,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,30,389,0.5171996855419024,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,40,388,1.3138632799600516,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,50,385,4.343521306463636,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,60,380,5.410098035817368,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,90,291,-1.942494404186941,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,120,190,-0.9982470286878948,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,150,48,18.611610377054166,False,,,Unavailable,C below 500 FTDs. No supported C start; A and B rise in the same-user drop check.
+segment_ember,180,0,,False,,,Unavailable,No C user reached this day. No supported C start; A and B rise in the same-user drop check.
+segment_ember,210,0,,False,,,Unavailable,No C user reached this day. No supported C start; A and B rise in the same-user drop check.
+segment_ember,240,0,,False,,,Unavailable,No C user reached this day. No supported C start; A and B rise in the same-user drop check.
+segment_ember,270,0,,False,,,Unavailable,No C user reached this day. No supported C start; A and B rise in the same-user drop check.
+segment_ember,300,0,,False,,,Unavailable,No C user reached this day. No supported C start; A and B rise in the same-user drop check.
+segment_ember,330,0,,False,,,Unavailable,No C user reached this day. No supported C start; A and B rise in the same-user drop check.
+segment_ember,360,0,,False,,,Unavailable,No C user reached this day. No supported C start; A and B rise in the same-user drop check.
+segment_fjord,7,350,-0.08391260032428574,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,14,335,3.345473484430149,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,20,325,2.987986862432307,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,30,293,11.031960135846758,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,40,261,8.705248067405364,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,50,239,12.357989007069456,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,60,195,30.09668643247744,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,90,94,5.937077471121277,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,120,33,44.41602299826666,False,,,Unavailable,C below 500 FTDs. No supported C start; B rises much faster in the same-user check.
+segment_fjord,150,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_fjord,180,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_fjord,210,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_fjord,240,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_fjord,270,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_fjord,300,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_fjord,330,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_fjord,360,0,,False,,,Unavailable,No C user reached this day. No supported C start; B rises much faster in the same-user check.
+segment_grove,7,70,2.0062611143657145,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,14,70,3.1319492508057145,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,20,69,3.3526960294086954,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,30,67,3.3787455284208954,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,40,67,3.534549051016418,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,50,67,3.9145838867283578,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,60,64,-1.2025786050328129,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,90,17,5.297511087711764,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,120,6,5.961945088166668,False,,,Unavailable,C below 500 FTDs. Neither reference has a supported observation.
+segment_grove,150,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_grove,180,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_grove,210,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_grove,240,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_grove,270,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_grove,300,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_grove,330,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_grove,360,0,,False,,,Unavailable,No C user reached this day. Neither reference has a supported observation.
+segment_harbor,7,19,-18.12904950587895,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,14,19,-9.452601277668421,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,20,18,-6.852070955488889,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,30,18,-4.133302180033333,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,40,17,-7.789927002758824,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,50,16,-20.34199172618125,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,60,15,-21.91652879844,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,90,12,-28.46872361216667,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,120,12,-28.760374694258335,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,150,11,-32.24018630593636,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,180,9,-43.40703568527778,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,210,8,-43.837853057775,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,240,5,-71.17094634278001,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,270,5,-71.17094634278001,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,300,5,-71.17094634278001,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,330,5,-71.17094634278001,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
+segment_harbor,360,5,-71.17094634278001,False,,,Unavailable,C below 500 FTDs. One user flips the late C mean; no credible starting value.
